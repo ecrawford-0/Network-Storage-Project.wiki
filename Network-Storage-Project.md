@@ -97,8 +97,7 @@ sudo systemctl status
 ![seaweedvolume1-service-running](https://user-images.githubusercontent.com/61421800/113932574-c4225a00-97c1-11eb-9e83-3aec037d62fd.PNG)
 
 ## Presentation and Demo video:
-watch the video below
-https://drive.google.com/file/d/1X8zCfjoHOIep2W1e2gQeu4IlbmaHWCzs/view?usp=sharing
+watch the video [here](https://drive.google.com/file/d/1X8zCfjoHOIep2W1e2gQeu4IlbmaHWCzs/view?usp=sharing)
 
 
 ## Reflection
