@@ -78,8 +78,23 @@ weed master &
 
 
 ## Setup the volume servers
-Now that the master server is setup, the volume server can be setup. There can be multiple volume servers setup on a single computer as well as distributing the volume servers across many computers. First make sure that seaweed is installed on all the servers. Again there are two ways for the 
+Now that the master server is setup, the volume server can be setup. There can be multiple volume servers setup on a single computer as well as distributing the volume servers across many computers. First make sure that seaweed is installed on all the servers. Again there are two ways to setup and run the volume server. 
+
+First create directories for the volume servers. For our environment, we created the directory called`seaweedshare` on ubuntu1, ubuntu2, and ubuntu3. Next create the file called `seaweedvolume1.service` and copy it so it looks like the screenshot below. [Here](https://raw.githubusercontent.com/ecrawford-0/Network-Storage-Project/master/seaweedvolume1.service) is a link to the file as well.
   
+![seaweedvolume1-service-config](https://user-images.githubusercontent.com/61421800/113932915-f92eac80-97c1-11eb-8f9b-697482ce644e.PNG)
+
+After reload the daemon as well as enabling, and starting the service 
+```
+sudo systemctl daemon-reload
+sudo systemctl start volume1
+sudo systemctl enable volume1
+```
+Check that the service is running without any issues as well.
+```
+sudo systemctl status
+```
+![seaweedvolume1-service-running](https://user-images.githubusercontent.com/61421800/113932574-c4225a00-97c1-11eb-9e83-3aec037d62fd.PNG)
 
 ## Presentation and Demo video:
 watch the video below
