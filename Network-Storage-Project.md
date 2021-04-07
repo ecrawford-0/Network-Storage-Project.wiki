@@ -3,6 +3,13 @@
 
 For our group project, our team utilized Seaweed. Seaweed is an opensource distributed file system. **PUT MORE INFORMATION HERE FROM SLIDES**
 
+## Network Diagram
+![NetworkDiagram](https://user-images.githubusercontent.com/36739730/113934521-dbfadd80-97c3-11eb-93c2-f7dc439bc272.png)
+
+## Server Hierarchy 
+
+![ServerHierarchy](https://user-images.githubusercontent.com/36739730/113934592-f7fe7f00-97c3-11eb-9458-803ed8e1321c.png)
+
 ## Machines used:
 | hostname  | ip address and submask | purpose 
 | --------- |  ---------   |  ------- | 
