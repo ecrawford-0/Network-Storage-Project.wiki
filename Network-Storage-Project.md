@@ -1,7 +1,7 @@
 # Seaweed
 ![](https://raw.githubusercontent.com/chrislusf/seaweedfs/master/note/seaweedfs.png)
 
-For my group project, our team utilized Seaweed. Seaweed is an opensource distributed file system.
+For our group project, our team utilized Seaweed. Seaweed is an opensource distributed file system. **PUT MORE INFORMATION**
 
 ## Machines used:
 | hostname  | ip address and submask | purpose 
@@ -17,7 +17,7 @@ For my group project, our team utilized Seaweed. Seaweed is an opensource distri
 
 
 ## Presentation and Demo video:
-
+watch the video below
 https://drive.google.com/file/d/1X8zCfjoHOIep2W1e2gQeu4IlbmaHWCzs/view?usp=sharing
 
 
