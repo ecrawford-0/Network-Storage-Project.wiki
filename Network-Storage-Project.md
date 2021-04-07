@@ -6,10 +6,6 @@ For our group project, our team utilized Seaweed. Seaweed is an opensource distr
 ## Network Diagram
 ![NetworkDiagram](https://user-images.githubusercontent.com/36739730/113934521-dbfadd80-97c3-11eb-93c2-f7dc439bc272.png)
 
-## Server Hierarchy 
-
-![ServerHierarchy](https://user-images.githubusercontent.com/36739730/113934592-f7fe7f00-97c3-11eb-9458-803ed8e1321c.png)
-
 ## Machines used:
 | hostname  | ip address and submask | purpose 
 | --------- |  ---------   |  ------- | 
@@ -18,6 +14,11 @@ For our group project, our team utilized Seaweed. Seaweed is an opensource distr
 | ubuntu1-group2 |  10.0.5.10/24 | seaweedfs master server |
 | ubuntu2-group2 |  10.0.5.11/24 | seaweedfs volume server|
 | ubuntu3-group2 |  10.0.5.12/24 | seaweedfs volume server|
+
+## Server Hierarchy 
+
+![ServerHierarchy](https://user-images.githubusercontent.com/36739730/113934592-f7fe7f00-97c3-11eb-9458-803ed8e1321c.png)
+
 
 
 ## Installation Process:
@@ -102,6 +103,10 @@ Check that the service is running without any issues as well.
 sudo systemctl status
 ```
 ![seaweedvolume1-service-running](https://user-images.githubusercontent.com/61421800/113932574-c4225a00-97c1-11eb-9e83-3aec037d62fd.PNG)
+
+
+##
+
 
 ## Presentation and Demo video:
 watch the video [here](https://drive.google.com/file/d/1X8zCfjoHOIep2W1e2gQeu4IlbmaHWCzs/view?usp=sharing)
