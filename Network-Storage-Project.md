@@ -1,4 +1,6 @@
 # Seaweed
+![](https://raw.githubusercontent.com/chrislusf/seaweedfs/master/note/seaweedfs.png)
+
 For my group project, our team utilized Seaweed. Seaweed is an opensource distributed file system.
 
 ## Machines used:
@@ -14,7 +16,9 @@ For my group project, our team utilized Seaweed. Seaweed is an opensource distri
 ## Installation Process:
 
 
-## Presentation and Demo:
+## Presentation and Demo video:
+
+https://drive.google.com/file/d/1X8zCfjoHOIep2W1e2gQeu4IlbmaHWCzs/view?usp=sharing
 
 
 ## Reflection
