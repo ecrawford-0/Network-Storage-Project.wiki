@@ -54,7 +54,7 @@ weed version
 ![weed-version](https://user-images.githubusercontent.com/61421800/113926398-195a6d80-97ba-11eb-9b48-fe0e58e01676.PNG)
 
 ## Setup the master servers
-Now that seaweed is installed, the master server can be setup. There are two differents ways to start master server. One way is to start the master server using systemd. To do this create a file called `seaweedmaster.service` located in `/etc/systemd/system`. In the file copy so it looks like the screenshot below. As well [here](https://raw.githubusercontent.com/ecrawford-0/Network-Storage-Project/master/seaweedmaster.service) is link to the file.  
+Now that seaweed is installed, the master server can be setup. There are two differents ways to start master server. One way is to start the master server using systemd. To do this create a file called `seaweedmaster.service` located in `/etc/systemd/system`. In the file copy so it looks like the screenshot below. Notice how in screenshot below the value `defaultReplicaton=002`, this means that a file will be replicated on two other servers on the same rack. the As well [here](https://raw.githubusercontent.com/ecrawford-0/Network-Storage-Project/master/seaweedmaster.service) is link to the file.  
 
 ![seaweed-master-service-config](https://user-images.githubusercontent.com/61421800/113930136-e9619900-97be-11eb-90ce-356561ed6271.PNG)
 
