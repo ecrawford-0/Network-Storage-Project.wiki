@@ -109,6 +109,16 @@ sudo systemctl status
 
 With seaweed this is a web interface which can be accessed by entering the ip address of the master server on port 9333, so for our environment 
 
+## Adding files
+The process to add a file to a seaweed server utilizes the curl command. First curl a seaweedFS server 
+
+
+## Viewing files
+
+## Delting files
+
+## Creating temporary files
+
 
 ## Presentation and Demo video:
 watch the video [here](https://drive.google.com/file/d/1X8zCfjoHOIep2W1e2gQeu4IlbmaHWCzs/view?usp=sharing)
