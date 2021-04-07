@@ -1,7 +1,7 @@
 # Seaweed
 ![](https://raw.githubusercontent.com/chrislusf/seaweedfs/master/note/seaweedfs.png)
 
-For our group project, our team utilized Seaweed. Seaweed is an opensource distributed file system. **PUT MORE INFORMATION HERE FROM SLIDES**
+For our group project, our team utilized Seaweed. Seaweed is an opensource distributed file system. SeaweedFS is well suited for use in cloud environments and includes documentation for Amazon S3. Seaweed allows for replication and fail over to protect your data. 
 
 ## Network Diagram
 ![NetworkDiagram](https://user-images.githubusercontent.com/36739730/113934521-dbfadd80-97c3-11eb-93c2-f7dc439bc272.png)
@@ -105,7 +105,9 @@ sudo systemctl status
 ![seaweedvolume1-service-running](https://user-images.githubusercontent.com/61421800/113932574-c4225a00-97c1-11eb-9e83-3aec037d62fd.PNG)
 
 
-##
+## The seaweed webgui
+
+With seaweed this is a web interface which can be accessed by entering the ip address of the master server on port 9333, so for our environment 
 
 
 ## Presentation and Demo video:
